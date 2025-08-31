@@ -1,0 +1,13 @@
+__pycache__/
+.DB_Store
+Thubs.db
+*.db.sqlite3
+.env
+airflow.cfg
+*.db
+*.log
+/airflow/airflow-webserver.pid
+/airflow/airflow.db/
+/airflow/logs/
+/airflow/plugins/__pycache__/
+/airflow/plugins/*.pyc
